@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Paletti Ristopub Maastricht - Innovation, passion and good food. Southern Italian cuisine in the heart of Maastricht.">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Paletti Ristopub | Maastricht</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" as="image" href="assets/paletti-ristopub-1.jpg">
+</head>
+<body>
+
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <span class="loader-text">Paletti</span>
+    </div>
+
+    <!-- Custom Cursor (desktop only) -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="assets/logo-black.png" alt="Paletti" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="logo-text" style="display:none;">PALETTI</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="mobile-nav-cta"><a href="https://butl.nl/ALE2A" target="_blank" rel="noopener" class="btn btn-dark btn-mobile-order">Order Online</a></li>
+            </ul>
+            <a href="https://butl.nl/ALE2A" target="_blank" rel="noopener" class="btn btn-nav">Order Online</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('assets/paletti-ristopub-1.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('assets/paletti-ristopub-2.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('assets/paletti-ristopub-3.jpg')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-split>Paletti Ristopub</h1>
+            <div class="hero-line"></div>
+            <p class="hero-subtitle">Innovation, passion and good food</p>
+            <a href="#menu" class="btn btn-hero">Discover Our Menu</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+        <div class="hero-slider-dots">
+            <button class="slider-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="slider-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button class="slider-dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text animate-left">
+                    <h2 class="section-title" data-reveal>Our Story</h2>
+                    <div class="section-divider"></div>
+                    <p class="about-description">
+                        Paletti is more than just a restaurant. It is a place where the warmth of southern Italian hospitality meets the vibrant energy of a modern pub. Located in the heart of Maastricht, we bring together two worlds: the comfort of a neighbourhood pub and the quality of authentic Italian cuisine.
+                    </p>
+                    <p class="about-description">
+                        Our kitchen draws inspiration from the rich culinary traditions of southern Italy, using fresh, seasonal ingredients to craft dishes that are both familiar and exciting. Every plate tells a story of passion, heritage, and innovation.
+                    </p>
+                    <p class="about-description">
+                        Whether you are stopping by for a drink with friends or sitting down for a full dinner, Paletti offers an experience rooted in community, quality, and a love for great food.
+                    </p>
+                    <a href="#contact" class="btn btn-dark">Visit Us</a>
+                </div>
+                <div class="about-image image-reveal animate-right">
+                    <img src="assets/sito.jpg" alt="About Paletti" onerror="this.parentElement.style.background='#f5f5f5';">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Band -->
+    <div class="parallax-band" style="background-image: url('assets/paletti-ristopub-5.jpg')">
+        <div class="parallax-text animate-on-scroll">
+            <blockquote>"Where southern Italian tradition meets the heart of Maastricht"</blockquote>
+            <cite>Paletti Ristopub</cite>
+        </div>
+    </div>
+
+    <!-- Menu Section -->
+    <section class="section section-alt" id="menu">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title" data-reveal>Our Menu</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">A seasonal selection of southern Italian flavours, crafted with passion and the finest ingredients.</p>
+            </div>
+            <div class="menu-grid stagger-children">
+                <div class="menu-card stagger-item">
+                    <div class="menu-card-image">
+                        <img src="assets/bg-piatto-4.jpg" alt="Our Kitchen" onerror="this.parentElement.style.background='#e5e5e5';">
+                    </div>
+                    <div class="menu-card-info">
+                        <h3>Antipasti &amp; Starters</h3>
+                        <p>Traditional southern Italian appetisers, from bruschetta to seasonal specials, prepared with the freshest ingredients.</p>
+                    </div>
+                </div>
+                <div class="menu-card stagger-item">
+                    <div class="menu-card-image">
+                        <img src="assets/paletti-ristopub-5.jpg" alt="Dining at Paletti" onerror="this.parentElement.style.background='#e5e5e5';">
+                    </div>
+                    <div class="menu-card-info">
+                        <h3>Pasta &amp; Mains</h3>
+                        <p>Handcrafted pasta dishes and hearty mains, from classic recipes to our weekly changing seasonal specials.</p>
+                    </div>
+                </div>
+                <div class="menu-card stagger-item">
+                    <div class="menu-card-image">
+                        <img src="assets/bar.jpg" alt="The Bar at Paletti" onerror="this.parentElement.style.background='#e5e5e5';">
+                    </div>
+                    <div class="menu-card-info">
+                        <h3>Drinks &amp; Cocktails</h3>
+                        <p>Unique cocktails, Italian wines, and craft beers. The perfect complement to your evening at the ristopub.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-cta animate-on-scroll">
+                <a href="https://butl.nl/ALE2A" target="_blank" rel="noopener" class="btn btn-dark">View Full Menu &amp; Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title" data-reveal>Visit Us</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">We look forward to welcoming you at Paletti Ristopub.</p>
+            </div>
+            <div class="contact-grid stagger-children">
+                <div class="contact-card stagger-item">
+                    <h3>Opening Hours</h3>
+                    <ul class="hours-list">
+                        <li><span class="day">Monday</span><span class="time closed">Closed</span></li>
+                        <li><span class="day">Tuesday</span><span class="time closed">Closed</span></li>
+                        <li><span class="day">Wednesday</span><span class="time">17:00 - 22:00</span></li>
+                        <li><span class="day">Thursday</span><span class="time">17:00 - 22:00</span></li>
+                        <li><span class="day">Friday</span><span class="time">17:00 - 23:00</span></li>
+                        <li><span class="day">Saturday</span><span class="time">17:00 - 23:00</span></li>
+                        <li><span class="day">Sunday</span><span class="time">17:00 - 22:00</span></li>
+                    </ul>
+                </div>
+                <div class="contact-card stagger-item">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-label">Address</span>
+                            <span class="contact-value">Tongersestraat 40<br>6211 LP Maastricht</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+31637377321" class="contact-value contact-link">+31 6 373 77 321</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:restaurantpaletti@gmail.com" class="contact-value contact-link">restaurantpaletti@gmail.com</a>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Tongersestraat+40+6211+LP+Maastricht" target="_blank" rel="noopener" class="btn btn-dark btn-small">Get Directions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/logo-white.png" alt="Paletti" class="footer-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="footer-logo-text" style="display:none;">PALETTI</span>
+                    <p class="footer-tagline">Innovation, passion and good food.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/ristopub.paletti" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/paletti.ristopub/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Paletti Ristopub Maastricht. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="mobile-sticky-cta" id="mobileCta">
+        <a href="https://butl.nl/ALE2A" target="_blank" rel="noopener">Order Online</a>
+        <a href="tel:+31637377321">Call Us</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
